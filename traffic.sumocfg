@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <input>
+        <net-file value="Practice_Output.net.xml"/>
+        <route-files value="poisson_lambda2.rou.xml"/>
+    </input>
+
+    <time>
+        <begin value="0"/>
+        <end value="1000"/>
+        <step-length value="1"/>
+    </time>
+	<output>
+        <fcd-output value="fcd_lambda_2.xml"/>
+    </output>
+</configuration>
