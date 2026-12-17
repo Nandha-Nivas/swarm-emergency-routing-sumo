@@ -2,17 +2,10 @@
 config.py
 
 Central configuration module for the SUMO Emergency Vehicle Routing
-project (Pure PSO edition).
+project.
 
 Every tunable constant used anywhere in the project MUST live here.
 No other module should hardcode a magic number, weight, path, or ID.
-
-This is a PURE Particle Swarm Optimization implementation. There is
-NO Dijkstra algorithm, NO A*, NO P-Median / Corridor Facility
-Selection, and NO Genetic Algorithm anywhere in this project. Every
-routing decision is made by generating a feasible search space of
-candidate routes (route_generator.py) and optimizing over that space
-exclusively with PSO (pso_core.py / pso_optimizer.py / pso_rerouting.py).
 
 Sections:
     1. Path Configuration
