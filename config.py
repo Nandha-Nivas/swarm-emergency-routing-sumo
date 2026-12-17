@@ -56,7 +56,7 @@ MANUAL_DATA_DIR = None
 # the .py scripts sit in their own subfolder, one level below the
 # folder containing the SUMO data files). Set MANUAL_DATA_DIR above
 # to override this on a different machine/folder layout.
-DATA_DIR = MANUAL_DATA_DIR if MANUAL_DATA_DIR is not None else os.path.dirname(BASE_DIR)
+DATA_DIR = MANUAL_DATA_DIR if MANUAL_DATA_DIR is not None else BASE_DIR
 
 # SUMO configuration file (relative to DATA_DIR).
 # Update the filename here if your .sumocfg is named differently.
